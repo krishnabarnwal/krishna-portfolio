@@ -1,0 +1,13 @@
+docs/
+tests/
+test-results/
+playwright-report/
+.git/
+.next/
+node_modules/
+*.bundle
+*.zip
+*.pdf
+*.webm
+scripts/
+*.md
